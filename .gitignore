@@ -1,0 +1,28 @@
+# Virtual environments
+
+.venv/
+venv/
+
+# Environment variables and API keys
+
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated files
+*.log
+
+# others
+.guides/
