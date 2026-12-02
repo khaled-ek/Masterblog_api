@@ -1,0 +1,44 @@
+[
+    {
+        "id": 2,
+        "title": "Second post",
+        "content": "This is the second post.",
+        "author": "Khaled",
+        "date": "2023-06-07"
+    },
+    {
+        "id": 3,
+        "author": "Khaled",
+        "title": "Test1",
+        "content": "Added using the front-end",
+        "date": "2026-11-24"
+    },
+    {
+        "id": 5,
+        "author": "John",
+        "title": "Test3",
+        "content": "Added using the front-end",
+        "date": "2026-12-02"
+    },
+    {
+        "id": 6,
+        "author": "Chris",
+        "title": "Test 4",
+        "content": "Added using the front-end",
+        "date": "2026-12-02"
+    },
+    {
+        "id": 7,
+        "author": "Andreas",
+        "title": "Test 5",
+        "content": "Added using the front-end",
+        "date": "2026-12-02"
+    },
+    {
+        "id": 8,
+        "author": "Andre",
+        "title": "Test 6",
+        "content": "Added using the front-end",
+        "date": "2026-12-02"
+    }
+]

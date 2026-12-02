@@ -15,7 +15,13 @@
             <button onclick="loadPosts()">Load Posts</button>
         </div>
         <div class="input-field">
+            <input type="text" id="search-query" placeholder="Search by title, author, content, or date...">
+            <button onclick="searchPosts()">Search</button>
+            <button onclick="clearSearch()">Clear</button>
+        </div>
+        <div class="input-field">
             <input type="text" id="post-title" placeholder="Enter Post Title">
+            <input type="text" id="post-author" placeholder="Enter Post author">
             <input type="text" id="post-content" placeholder="Enter Post Content">
             <button onclick="addPost()">Add Post</button>
         </div>
